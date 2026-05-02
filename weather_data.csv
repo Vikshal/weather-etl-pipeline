@@ -1,0 +1,2 @@
+time,interval,temperature,windspeed,winddirection,is_day,weathercode
+2026-05-02T16:00,900,14.4,8.3,214,1,3

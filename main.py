@@ -26,8 +26,12 @@ def extract_data():
 def transform_data(row_data):
     current_info = row_data['current_weather']
     df = pd.DataFrame([current_info])
-
     return df
+
+
+def load_data(df):
+    df.to_csv('weather_data.csv', index=False)
+    print("Data saved to weather_data.csv")
 
 
 
@@ -37,6 +41,9 @@ if __name__ == "__main__":
     if weather_data:
         df = transform_data(weather_data)
         print(df)
+
+        # сохраняем готовую таблицу в файл
+        load_data(df)
 
 
 
